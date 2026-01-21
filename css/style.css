@@ -1,0 +1,59 @@
+/* Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap");
+
+body {
+  font-family: "Sarabun", sans-serif;
+  background-color: #f3f4f6;
+}
+
+/* Glassmorphism Card Effect */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+/* Custom Table Styles */
+table thead tr {
+  background-color: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+}
+
+table tbody tr:hover {
+  background-color: #f1f5f9;
+  transition: background-color 0.2s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Sidebar Active State Gradient */
+.sidebar-active {
+  background: linear-gradient(
+    90deg,
+    rgba(30, 64, 175, 1) 0%,
+    rgba(30, 58, 138, 1) 100%
+  );
+  border-right: 4px solid #60a5fa;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateX(4px);
+  transition: all 0.2s ease;
+}
